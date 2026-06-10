@@ -4,7 +4,7 @@
 
 AI App Compiler is an AI-powered software generation system that transforms natural language application requirements into structured software artifacts.
 
-The system analyzes user requirements and automatically generates:
+The system automatically generates:
 
 * UI Specifications
 * API Definitions
@@ -13,7 +13,7 @@ The system analyzes user requirements and automatically generates:
 * Backend Code
 * Frontend Code
 
-In addition, the system performs validation, consistency checking, automatic repair, runtime simulation, and evaluation to ensure generated outputs are reliable and executable.
+Additionally, the system performs validation, consistency checking, automatic repair, runtime simulation, and evaluation to ensure generated outputs are reliable and executable.
 
 ---
 
@@ -29,9 +29,9 @@ In addition, the system performs validation, consistency checking, automatic rep
 * UI Generator
 * API Generator
 * Authentication Generator
-* Database Schema Generator
-* Backend Code Generator
-* Frontend Code Generator
+* Schema Generator
+* Backend Code Generation
+* Frontend Code Generation
 
 ### Quality Assurance
 
@@ -52,14 +52,12 @@ In addition, the system performs validation, consistency checking, automatic rep
 
 * Modern Streamlit Dashboard
 * Live Frontend Preview
-* Downloadable Generated Artifacts
 * Metrics Dashboard
+* Downloadable Evaluation Reports
 
 ---
 
 ## System Architecture
-
-The AI App Compiler follows the pipeline below:
 
 User Prompt
 
@@ -122,9 +120,7 @@ Metrics collected include:
 
 Results are stored in:
 
-```text
 metrics/results.json
-```
 
 and visualized through the Streamlit Metrics Dashboard.
 
@@ -153,7 +149,6 @@ Note: Results may vary depending on prompt complexity, model configuration, and 
 
 ### Backend
 
-* Python
 * FastAPI
 
 ### AI Layer
@@ -203,20 +198,13 @@ ai-app-compiler/
 
 ## Running the Project
 
-### 1. Clone Repository
-
-```bash
-git clone <repository-url>
-cd ai-app-compiler
-```
-
-### 2. Install Dependencies
+### Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Configure Environment Variables
+### Configure Environment Variables
 
 Create a `.env` file:
 
@@ -224,7 +212,7 @@ Create a `.env` file:
 OPENROUTER_API_KEY=your_api_key_here
 ```
 
-### 4. Run Application
+### Run Application
 
 ```bash
 streamlit run app.py
@@ -253,8 +241,6 @@ Generated Outputs:
 
 ## Generated Artifacts
 
-The system automatically generates:
-
 ### Database
 
 * SQL Schema
@@ -278,10 +264,10 @@ The system automatically generates:
 ## Future Improvements
 
 * Multi-model support
-* Advanced architecture generation
 * Cloud deployment generation
 * Docker configuration generation
 * CI/CD pipeline generation
+* Advanced architecture synthesis
 * Agent-based repair workflows
 
 ---
@@ -289,5 +275,3 @@ The system automatically generates:
 ## Author
 
 **Pavanendra G R**
-
-AI App Compiler Project
