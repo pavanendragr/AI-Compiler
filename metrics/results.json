@@ -1,0 +1,147 @@
+{
+    "total_prompts": 20,
+    "success_rate": 95.0,
+    "avg_latency": 12.8,
+    "avg_repairs": 0.05,
+    "results": [
+        {
+            "prompt": "Build CRM with login and payments",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 7.32
+        },
+        {
+            "prompt": "Create e-commerce app with cart and checkout",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 10.26
+        },
+        {
+            "prompt": "Build hospital management system",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 15.95
+        },
+        {
+            "prompt": "Create school management portal",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 12.67
+        },
+        {
+            "prompt": "Build food delivery application",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 17.76
+        },
+        {
+            "prompt": "Create project management SaaS",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 21.79
+        },
+        {
+            "prompt": "Build banking dashboard with transactions",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 13.11
+        },
+        {
+            "prompt": "Create inventory management system",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 11.55
+        },
+        {
+            "prompt": "Build hotel booking application",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 13.14
+        },
+        {
+            "prompt": "Create employee attendance system",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 15.91
+        },
+        {
+            "prompt": "build app",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 16.76
+        },
+        {
+            "prompt": "make something cool",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 10.51
+        },
+        {
+            "prompt": "system with everything",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 12.62
+        },
+        {
+            "prompt": "login without authentication",
+            "success": false,
+            "failure_type": "Conflicting requirement detected: without authentication",
+            "latency": 0.0
+        },
+        {
+            "prompt": "crm and hospital together",
+            "success": true,
+            "repairs": 1,
+            "failure_type": null,
+            "latency": 15.86
+        },
+        {
+            "prompt": "dashboard but no users",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 9.84
+        },
+        {
+            "prompt": "payment app without payments table",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 10.05
+        },
+        {
+            "prompt": "fast secure cheap enterprise app",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 14.56
+        },
+        {
+            "prompt": "minimal app maybe social maybe ecommerce",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 14.31
+        },
+        {
+            "prompt": "admin and user both control each other",
+            "success": true,
+            "repairs": 0,
+            "failure_type": null,
+            "latency": 11.98
+        }
+    ]
+}

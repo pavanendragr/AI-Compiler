@@ -1,0 +1,27 @@
+{
+    "real_prompts": [
+        "Build a CRM with login and contacts",
+        "Create an e-commerce app with cart and payments",
+        "Build a hospital management system",
+        "Create a school management portal",
+        "Build a task management app",
+        "Create a food delivery platform",
+        "Build a hotel booking app",
+        "Create a social media platform with messaging",
+        "Build an HR management system",
+        "Create an online learning platform"
+    ],
+
+    "edge_cases": [
+        "app",
+        "hello",
+        "build something",
+        "make login without authentication",
+        "create free premium system",
+        "dashboard",
+        "payment but no users",
+        "fast secure cheap perfect app",
+        "hi",
+        "same app but different"
+    ]
+}

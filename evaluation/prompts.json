@@ -1,0 +1,27 @@
+{
+    "real_prompts": [
+      "Build CRM with login and payments",
+      "Create e-commerce app with cart and checkout",
+      "Build hospital management system",
+      "Create school management portal",
+      "Build food delivery application",
+      "Create project management SaaS",
+      "Build banking dashboard with transactions",
+      "Create inventory management system",
+      "Build hotel booking application",
+      "Create employee attendance system"
+    ],
+  
+    "edge_cases": [
+      "build app",
+      "make something cool",
+      "system with everything",
+      "login without authentication",
+      "crm and hospital together",
+      "dashboard but no users",
+      "payment app without payments table",
+      "fast secure cheap enterprise app",
+      "minimal app maybe social maybe ecommerce",
+      "admin and user both control each other"
+    ]
+  }
